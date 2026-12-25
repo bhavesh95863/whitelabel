@@ -13,7 +13,7 @@ dependencies = [
 
 [tool.bench.frappe-dependencies]
 frappe = ">=15.0.0,<17.0.0"
-
+erpnext = ">=16.0.0,<17.0.0"
 [project.urls]
 Homepage = "https://github.com/bhavesh95863/whitelabel"
 Repository = "https://github.com/bhavesh95863/whitelabel.git"
